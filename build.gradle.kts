@@ -1,3 +1,3 @@
 plugins {
-	id("com.darkrockstudios.hammer.plugin") version "0.9.0"
+	id("com.darkrockstudios.hammer.plugin") version "1.0.0"
 }
